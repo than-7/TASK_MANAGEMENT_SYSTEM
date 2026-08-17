@@ -1,0 +1,350 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "name": "Admin Manager",
+      "email": "admin@tasks.io",
+      "role": "admin",
+      "createdAt": "2026-08-01T09:00:00.000Z",
+      "passwordHash": "ce6c0cce8538ae88fd2f51c7151d88399adcf25c32be8c57dc660bd54cbb7c8f"
+    },
+    {
+      "id": "usr_alex_2",
+      "name": "Alex Morgan",
+      "email": "alex@tasks.io",
+      "role": "user",
+      "createdAt": "2026-08-05T10:30:00.000Z",
+      "passwordHash": "ad91fda1bedb76137fb688416530fec3329d358c557a87155468d1b9faed9f7c"
+    },
+    {
+      "id": "usr_jordan_3",
+      "name": "Jordan Lee",
+      "email": "jordan@tasks.io",
+      "role": "user",
+      "createdAt": "2026-08-10T14:15:00.000Z",
+      "passwordHash": "cda6d2065c9fa51995522e84ad8a165a43540326fe9cde2b290b4c059a5edbf9"
+    },
+    {
+      "name": "Thanveer",
+      "email": "thanahamed2005@gmail.com",
+      "role": "user",
+      "passwordHash": "d00714d6ca6face962899a5c2f188a8a10d2f785933f40ab0ec7f5fdf87e53ba",
+      "id": "usr_9c3e5328",
+      "createdAt": "2026-08-16T15:57:41.658Z"
+    },
+    {
+      "name": "Taj",
+      "email": "taj@gmail.com",
+      "role": "admin",
+      "passwordHash": "bed6e6e65e3b09b1ef4ea3aa96cb3989da9b3ab359ed5473a7a58210b363c128",
+      "id": "usr_edab17e8",
+      "createdAt": "2026-08-17T05:01:59.039Z"
+    },
+    {
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "role": "user",
+      "passwordHash": "c6737f30f099543d12726d18962fe601f04bc19d169465c16b80d743a379cd3d",
+      "id": "usr_d51c9fc8",
+      "createdAt": "2026-08-17T05:10:31.392Z"
+    },
+    {
+      "name": "Thanvir",
+      "email": "thanvir@gmail.com",
+      "role": "user",
+      "passwordHash": "0e93c78566fbc21e3627dfcadac60ba5d0243789470029b07019f193a112fd15",
+      "id": "usr_f8875c99",
+      "createdAt": "2026-08-17T10:15:26.376Z"
+    },
+    {
+      "name": "bala",
+      "email": "bala@gmail.com",
+      "role": "user",
+      "passwordHash": "39baf572d6fee34dcad21c523a5990841177bca1fe065140c563b29e0326a1d1",
+      "id": "usr_0ab62b22",
+      "createdAt": "2026-08-17T12:04:44.441Z"
+    },
+    {
+      "name": "Arun",
+      "email": "arun@gmail.com",
+      "role": "admin",
+      "passwordHash": "e52de5c04fdd9791e03f71f31895aca0032788b976639ce6f2138fae8d578880",
+      "id": "usr_537bd05e",
+      "createdAt": "2026-08-17T12:06:55.731Z"
+    }
+  ],
+  "tasks": [
+    {
+      "userId": "usr_537bd05e",
+      "userEmail": "arun@gmail.com",
+      "userName": "Arun",
+      "title": "database connectivity",
+      "description": "Nodejs , Mysql",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-08-22",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_83b331f7",
+      "createdAt": "2026-08-17T12:07:43.072Z",
+      "updatedAt": "2026-08-17T12:07:43.072Z"
+    },
+    {
+      "userId": "usr_0ab62b22",
+      "userEmail": "bala@gmail.com",
+      "userName": "bala",
+      "title": "Java",
+      "description": "Springboot Nodejs",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-08-21",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_50a6db6f",
+      "createdAt": "2026-08-17T12:05:58.400Z",
+      "updatedAt": "2026-08-17T12:06:14.271Z"
+    },
+    {
+      "userId": "usr_f8875c99",
+      "userEmail": "thanvir@gmail.com",
+      "userName": "Thanvir",
+      "title": "Implement JWT Authentication",
+      "description": "Backend developnment",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-08-20",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_bd2b1617",
+      "createdAt": "2026-08-17T10:16:29.558Z",
+      "updatedAt": "2026-08-17T10:16:29.558Z"
+    },
+    {
+      "userId": "usr_9c3e5328",
+      "userEmail": "thanahamed2005@gmail.com",
+      "userName": "Thanveer",
+      "title": "Create Task Dashboard",
+      "description": "Build a dashboard where users can view their tasks, status, priority, and due dates.",
+      "status": "in-progress",
+      "priority": "low",
+      "dueDate": "2026-08-25",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_aa6af43d",
+      "createdAt": "2026-08-17T05:13:56.589Z",
+      "updatedAt": "2026-08-17T05:14:09.254Z"
+    },
+    {
+      "userId": "usr_9c3e5328",
+      "userEmail": "thanahamed2005@gmail.com",
+      "userName": "Thanveer",
+      "title": "Implement JWT Authentication",
+      "description": "Add JWT-based authentication to protect private APIs and allow only authenticated users to access task operations.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-08-28",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_2d48b56d",
+      "createdAt": "2026-08-17T05:13:03.602Z",
+      "updatedAt": "2026-08-17T05:14:19.065Z"
+    },
+    {
+      "userId": "usr_9c3e5328",
+      "userEmail": "thanahamed2005@gmail.com",
+      "userName": "Thanveer",
+      "title": "Build Task CRUD APIs",
+      "description": "Develop REST APIs to create, read, update, and delete tasks.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-08-18",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_47647240",
+      "createdAt": "2026-08-17T05:09:53.961Z",
+      "updatedAt": "2026-08-17T05:14:32.535Z"
+    },
+    {
+      "userId": "usr_9c3e5328",
+      "userEmail": "thanahamed2005@gmail.com",
+      "userName": "Thanveer",
+      "title": "2. Create User Registration Page",
+      "description": "Build a registration page that allows new users to create an account with name, email, and password.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-08-27",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_165bc93d",
+      "createdAt": "2026-08-17T05:08:32.741Z",
+      "updatedAt": "2026-08-17T05:15:37.528Z"
+    },
+    {
+      "userId": "usr_edab17e8",
+      "userEmail": "taj@gmail.com",
+      "userName": "Taj",
+      "title": "Build E-Commerce Product Management",
+      "description": "Develop the product management module for an e-commerce website. Admin users should be able to add, view, edit, and delete products. Customers should be able to browse products and view product details.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-08-22",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_0571fa1f",
+      "createdAt": "2026-08-17T05:06:09.745Z",
+      "updatedAt": "2026-08-17T05:06:21.041Z"
+    },
+    {
+      "userId": "usr_edab17e8",
+      "userEmail": "taj@gmail.com",
+      "userName": "Taj",
+      "title": "Implement User Login API",
+      "description": "Create a secure login API using Flask. Validate email and password, check the user from MySQL, and return an authentication response.",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-08-24",
+      "tags": [],
+      "subtasks": [],
+      "id": "tsk_39a2fa68",
+      "createdAt": "2026-08-17T05:04:38.741Z",
+      "updatedAt": "2026-08-17T05:04:38.741Z"
+    },
+    {
+      "id": "tsk_101",
+      "userId": "usr_admin_1",
+      "userEmail": "admin@tasks.io",
+      "userName": "Admin Manager",
+      "title": "Audit MySQL database connection pooling & query indexing",
+      "description": "Review schema.sql indexes on task.user_id, task.status and optimize connection pool thresholds in config.py.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-08-17",
+      "createdAt": "2026-08-12T08:00:00.000Z",
+      "updatedAt": "2026-08-14T11:00:00.000Z",
+      "tags": [
+        "Database",
+        "Backend",
+        "Optimization"
+      ],
+      "subtasks": [
+        {
+          "id": "sub_1",
+          "title": "Check indexes on task.status column",
+          "completed": true
+        },
+        {
+          "id": "sub_2",
+          "title": "Stress test connection pool size",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "tsk_102",
+      "userId": "usr_alex_2",
+      "userEmail": "alex@tasks.io",
+      "userName": "Alex Morgan",
+      "title": "Implement asynchronous JS fetch() task status toggles",
+      "description": "Ensure status transitions (Pending -> In-Progress -> Done) happen smoothly without requiring full page refresh.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-08-15",
+      "createdAt": "2026-08-11T12:00:00.000Z",
+      "updatedAt": "2026-08-15T16:00:00.000Z",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "AJAX"
+      ],
+      "subtasks": [
+        {
+          "id": "sub_3",
+          "title": "Write fetch() PATCH handler",
+          "completed": true
+        },
+        {
+          "id": "sub_4",
+          "title": "Add DOM status badge animation",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "tsk_103",
+      "userId": "usr_alex_2",
+      "userEmail": "alex@tasks.io",
+      "userName": "Alex Morgan",
+      "title": "Design clean task form modal with due date validation",
+      "description": "Add validation for mandatory title and prevent setting past due dates without user confirmation warning.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-08-23",
+      "createdAt": "2026-08-15T09:30:00.000Z",
+      "updatedAt": "2026-08-15T09:30:00.000Z",
+      "tags": [
+        "UI/UX",
+        "Forms"
+      ],
+      "subtasks": [
+        {
+          "id": "sub_5",
+          "title": "Add datepicker preset shortcuts",
+          "completed": false
+        },
+        {
+          "id": "sub_6",
+          "title": "Format error alerts inline",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "tsk_104",
+      "userId": "usr_jordan_3",
+      "userEmail": "jordan@tasks.io",
+      "userName": "Jordan Lee",
+      "title": "Setup Flask authentication blueprint & session security",
+      "description": "Configure bcrypt hashing in user_model.py and secure session cookies in config.py.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-08-16",
+      "createdAt": "2026-08-13T15:00:00.000Z",
+      "updatedAt": "2026-08-15T18:00:00.000Z",
+      "tags": [
+        "Security",
+        "Flask",
+        "Auth"
+      ],
+      "subtasks": [
+        {
+          "id": "sub_7",
+          "title": "Implement login decorator",
+          "completed": true
+        },
+        {
+          "id": "sub_8",
+          "title": "Test invalid password rate limiting",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "tsk_105",
+      "userId": "usr_admin_1",
+      "userEmail": "admin@tasks.io",
+      "userName": "Admin Manager",
+      "title": "Generate system statistics and user workload metrics",
+      "description": "Build aggregated reporting API showing total tasks, completion percentage, and overdue items per user.",
+      "status": "pending",
+      "priority": "low",
+      "dueDate": "2026-08-23",
+      "createdAt": "2026-08-14T10:00:00.000Z",
+      "updatedAt": "2026-08-14T10:00:00.000Z",
+      "tags": [
+        "Admin",
+        "Analytics"
+      ],
+      "subtasks": []
+    }
+  ]
+}
